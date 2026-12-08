@@ -1,0 +1,14 @@
+
+            status = (
+                "UNKNOWN" if vulnerabilities is None
+                else "VULNERABLE" if vulnerabilities
+                else "NO_MATCH"
+            )
+
+            results.append({
+                "package": requirement.name,
+                "version": str(version),
+                "status": status,
+                "vulnerabilities": vulnerabilities or [],
+                "line": line_number
+            })
