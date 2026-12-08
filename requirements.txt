@@ -1,0 +1,4 @@
+
+requests>=2.32.0
+colorama>=0.4.6
+packaging>=24.0
