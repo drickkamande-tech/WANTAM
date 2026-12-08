@@ -1,0 +1,9 @@
+
+{
+    "suppressions": [
+        {
+            "rule_id": "WANTAM-WEB-004",
+            "reason": "Reviewed and accepted by security team"
+        }
+    ]
+}
